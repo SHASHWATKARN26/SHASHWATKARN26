@@ -2,7 +2,7 @@
 
 I'm a B.Tech Computer Science student with a strong foundation in Data Structures and Algorithms. I like turning ideas into working software, from data dashboards to AI-powered web apps.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/karnshashwat/) [![Email](https://img.shields.io/badge/Email-14283F?style=flat-square)](mailto:shashwat.karn@icloud.com)
+**[LinkedIn](https://www.linkedin.com/in/karnshashwat/)** · **[Email](mailto:shashwat.karn@icloud.com)**
 
 ## Featured projects
 
@@ -51,11 +51,7 @@ Skill assessment, progress tracking and personalised learning roadmaps.
 
 ## Skills
 
-| | |
-|---|---|
-| **Languages** | <img alt="Python" src="https://img.shields.io/badge/Python-14283F?style=flat-square&logo=python&logoColor=4B9CD3"> <img alt="Java" src="https://img.shields.io/badge/Java-14283F?style=flat-square&logo=openjdk&logoColor=F89820"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-14283F?style=flat-square&logo=cplusplus&logoColor=659AD2"> <img alt="C" src="https://img.shields.io/badge/C-14283F?style=flat-square&logo=c&logoColor=A8B9CC"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-14283F?style=flat-square&logo=javascript&logoColor=F7DF1E"> |
-| **Web** | <img alt="React" src="https://img.shields.io/badge/React-14283F?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-14283F?style=flat-square&logo=nodedotjs&logoColor=5FA04E"> <img alt="Express" src="https://img.shields.io/badge/Express-14283F?style=flat-square&logo=express&logoColor=FFFFFF"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-14283F?style=flat-square&logo=fastapi&logoColor=00C7A9"> <img alt="Django" src="https://img.shields.io/badge/Django-14283F?style=flat-square&logo=django&logoColor=44B78B"> |
-| **Data and tools** | <img alt="SQL" src="https://img.shields.io/badge/SQL-14283F?style=flat-square&logo=sqlite&logoColor=7FC4E8"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-14283F?style=flat-square&logo=mongodb&logoColor=47A248"> <img alt="Git" src="https://img.shields.io/badge/Git-14283F?style=flat-square&logo=git&logoColor=F05032"> <img alt="Postman" src="https://img.shields.io/badge/Postman-14283F?style=flat-square&logo=postman&logoColor=FF6C37"> |
+<img src="skills.svg" alt="Languages: Python, Java, C++, C, JavaScript; Web: React, Node.js, Express, FastAPI, Django; Data and tools: SQL, MongoDB, Git, Postman" width="100%">
 
 ## Experience
 
