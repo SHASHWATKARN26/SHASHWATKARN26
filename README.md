@@ -45,8 +45,8 @@ B.Tech Computer Science student at VIT Vellore with a strong foundation in Data 
 | Project | What it does | Built with |
 |---|---|---|
 | ⚖️ [AI Legal Assistant for an Advocate](https://github.com/SHASHWATKARN26/advocate-website) | Website with an AI chatbot that answers general legal questions | HTML, CSS, JavaScript, Node.js |
-| 🏁 [Formula 1 Statistics Analyzer](https://github.com/SHASHWATKARN26/F1VITE) | Compares drivers and teams by season, with an AI chatbot. Built with [Aryan Anand](https://github.com/AryanAnand1978) | React, Node.js, Express |
-| 📊 [F1 Probability and Statistics](https://github.com/SHASHWATKARN26/F1_PROBABILITY) | Mean, variance, regression and probability models on real lap data. Built with [Aryan Anand](https://github.com/AryanAnand1978) | Python, FastAPI, React |
+| 🏁 [Formula 1 Statistics Analyzer](https://github.com/SHASHWATKARN26/F1VITE) | Compares drivers and teams by season, with an AI chatbot | React, Node.js, Express |
+| 📊 [F1 Probability and Statistics](https://github.com/SHASHWATKARN26/F1_PROBABILITY) | Mean, variance, regression and probability models on real lap data | Python, FastAPI, React |
 | 📈 Placement Preparation Tracker | Skill assessment and personalised learning roadmaps | HTML, CSS, JavaScript, Node.js |
 
 ## 💼 Experience
