@@ -34,6 +34,8 @@ Compares drivers and teams race by race, with an AI chatbot for questions.
 
 An advocate's website with a chatbot that answers general legal questions in English or Hindi.
 
+**[Visit the live site](https://drbidhuranjan.netlify.app/)**
+
 `JavaScript` `Node.js` `Netlify`
 
 </td>
