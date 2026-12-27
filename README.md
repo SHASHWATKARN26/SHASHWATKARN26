@@ -28,7 +28,7 @@ Compares drivers and teams race by race, with an AI chatbot for questions.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### [AI Legal Assistant](https://github.com/SHASHWATKARN26/advocate-website)
 
@@ -37,15 +37,6 @@ An advocate's website with a chatbot that answers general legal questions in Eng
 **[Visit the live site](https://drbidhuranjan.netlify.app/)**
 
 `JavaScript` `Node.js` `Netlify`
-
-</td>
-<td width="50%" valign="top">
-
-### Placement Preparation Tracker
-
-Skill assessment, progress tracking and personalised learning roadmaps.
-
-`HTML` `CSS` `JavaScript` `Node.js`
 
 </td>
 </tr>
