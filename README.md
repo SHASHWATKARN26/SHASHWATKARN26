@@ -1,62 +1,68 @@
-<h1 align="center">Hi, I'm Shashwat Karn 👋</h1>
+<img src="banner.svg" alt="Shashwat Karn, Computer Science student at VIT Vellore" width="100%">
 
-<p align="center">
-  <b>B.Tech Computer Science student at VIT Vellore</b><br>
-  Full-stack web development · AI applications · Data Structures and Algorithms
-</p>
+I'm a B.Tech Computer Science student with a strong foundation in Data Structures and Algorithms. I like turning ideas into working software, from data dashboards to AI-powered web apps.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/karnshashwat/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:shashwat.karn@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/karnshashwat/) [![Email](https://img.shields.io/badge/Email-14283F?style=flat-square)](mailto:shashwat.karn@icloud.com)
 
-## 🚀 Projects
+## Featured projects
 
-**📊 [F1 Probability and Statistics](https://github.com/SHASHWATKARN26/F1_PROBABILITY)**<br>
-Regression and probability distributions on real Formula 1 lap data, shown in an interactive dashboard.<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [F1 Probability and Statistics](https://github.com/SHASHWATKARN26/F1_PROBABILITY)
+
+Regression and probability distributions on real Formula 1 lap data, in an interactive dashboard.
+
 `Python` `FastAPI` `SciPy` `React`
 
-**🏁 [Formula 1 Statistics Analyzer](https://github.com/SHASHWATKARN26/F1VITE)**<br>
-Compares drivers and teams race by race, with an AI chatbot for questions.<br>
+</td>
+<td width="50%" valign="top">
+
+### [F1 Statistics Analyzer](https://github.com/SHASHWATKARN26/F1VITE)
+
+Compares drivers and teams race by race, with an AI chatbot for questions.
+
 `React` `Node.js` `Express` `Recharts`
 
-**⚖️ [AI Legal Assistant for an Advocate](https://github.com/SHASHWATKARN26/advocate-website)**<br>
-Website for a practising advocate, with a chatbot that answers general legal questions in English or Hindi.<br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI Legal Assistant](https://github.com/SHASHWATKARN26/advocate-website)
+
+An advocate's website with a chatbot that answers general legal questions in English or Hindi.
+
 `JavaScript` `Node.js` `Netlify`
 
-**📈 Placement Preparation Tracker**<br>
-Skill assessment with progress tracking and personalised learning roadmaps.<br>
+</td>
+<td width="50%" valign="top">
+
+### Placement Preparation Tracker
+
+Skill assessment, progress tracking and personalised learning roadmaps.
+
 `HTML` `CSS` `JavaScript` `Node.js`
 
-## 💻 Skills
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <br>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
-  <br>
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-</p>
+## Skills
 
-## 💼 Experience
+| | |
+|---|---|
+| **Languages** | <img alt="Python" src="https://img.shields.io/badge/Python-14283F?style=flat-square&logo=python&logoColor=4B9CD3"> <img alt="Java" src="https://img.shields.io/badge/Java-14283F?style=flat-square&logo=openjdk&logoColor=F89820"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-14283F?style=flat-square&logo=cplusplus&logoColor=659AD2"> <img alt="C" src="https://img.shields.io/badge/C-14283F?style=flat-square&logo=c&logoColor=A8B9CC"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-14283F?style=flat-square&logo=javascript&logoColor=F7DF1E"> |
+| **Web** | <img alt="React" src="https://img.shields.io/badge/React-14283F?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-14283F?style=flat-square&logo=nodedotjs&logoColor=5FA04E"> <img alt="Express" src="https://img.shields.io/badge/Express-14283F?style=flat-square&logo=express&logoColor=FFFFFF"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-14283F?style=flat-square&logo=fastapi&logoColor=00C7A9"> <img alt="Django" src="https://img.shields.io/badge/Django-14283F?style=flat-square&logo=django&logoColor=44B78B"> |
+| **Data and tools** | <img alt="SQL" src="https://img.shields.io/badge/SQL-14283F?style=flat-square&logo=sqlite&logoColor=7FC4E8"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-14283F?style=flat-square&logo=mongodb&logoColor=47A248"> <img alt="Git" src="https://img.shields.io/badge/Git-14283F?style=flat-square&logo=git&logoColor=F05032"> <img alt="Postman" src="https://img.shields.io/badge/Postman-14283F?style=flat-square&logo=postman&logoColor=FF6C37"> |
 
-| Role | Organisation | Dates |
-|---|---|---|
-| Python Programming Intern | Decodelabs | Feb 2026 – Mar 2026 |
-| Code Mentor Intern | Clarify Knowledge | May 2024 – Jul 2025 |
+## Experience
 
-## 🎓 Education
+- **Python Programming Intern**, Decodelabs · Feb 2026 – Mar 2026
+- **Code Mentor Intern**, Clarify Knowledge · May 2024 – Jul 2025
 
-**B.Tech in Computer Science**, Vellore Institute of Technology, 2024 – 2028 · CGPA 8.53<br>
-**Class XII**, St. Michael's High School, Patna, 2022 – 2024 · 86%
+## Education
+
+- **B.Tech in Computer Science**, Vellore Institute of Technology · 2024 – 2028 · CGPA 8.53
+- **Class XII**, St. Michael's High School, Patna · 2022 – 2024 · 86%
