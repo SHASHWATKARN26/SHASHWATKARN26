@@ -2,7 +2,7 @@
 
 I'm a B.Tech Computer Science student with a strong foundation in Data Structures and Algorithms. I like turning ideas into working software, from data dashboards to AI-powered web apps.
 
-**[LinkedIn](https://www.linkedin.com/in/karnshashwat/)** · **[Email](mailto:shashwat.karn@icloud.com)**
+**[Portfolio](https://shashwat-karn.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/karnshashwat/)** · **[Email](mailto:shashwat.karn@icloud.com)**
 
 ## Featured projects
 
